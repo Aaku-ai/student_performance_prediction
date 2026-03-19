@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Dashboard</title>
+    <link rel="stylesheet" href="Dashboard.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎓 Student Performance Prediction</h1>
+
+        <div class="card">
+            <form id="predictionForm">
+
+                <label>First Term Score (G1: 0-20)</label>
+                <input type="number" id="G1" min="0" max="20" required>
+
+                <label>Mid-Term Score (G2: 0-20)</label>
+                <input type="number" id="G2" min="0" max="20" required>
+
+                <label>Weekly Study Time (1-4)</label>
+                <input type="number" id="studytime" min="1" max="4" required>
+
+                <label>Number of Past Failures</label>
+                <input type="number" id="failures" min="0" required>
+
+                <label>Total Absences</label>
+                <input type="number" id="absences" min="0" required>
+
+                <button type="submit">Predict Final Grade</button>
+            </form>
+
+            <div class="result-box">
+                <h2 id="result"></h2>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
